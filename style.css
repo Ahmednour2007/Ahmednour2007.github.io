@@ -1,0 +1,197 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('https://i.pinimg.com/1200x/28/57/e9/2857e9e9c98d8ece420fb9a64212d0f4.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* الهيدر */
+header {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #f1c40f;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #2c3e50;
+}
+
+/* القائمة */
+nav {
+    background: #2c3e50;
+    padding: 10px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: #f1c40f;
+}
+
+/* المحتوى */
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 10px;
+}
+
+/* الجدول */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background: #f1c40f;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f9f9f9;
+}
+
+/* الفورم */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2c3e50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1f2a36;
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    color: #666;
+}
+nav {
+    display: flex;
+    justify-content: space-between; /* ده بيرمي اللوجو شمال واللينكات يمين */
+    align-items: center;
+    padding: 10px 20px;
+}
+
+.logo {
+    background-color: #007bff; /* اللون الأزرق */
+    color: white;
+    padding: 5px 15px;
+    font-weight: bold;
+    font-size: 24px;
+    border-radius: 5px;
+}
+
+/* --- قسم اتصل بنا (Contact Us Section) --- */
+
+.contact-section {
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* المربع الأساسي - بسيط وواضح */
+.contact-box {
+    background-color: #f9f9f9; /* لون فاتح مريح */
+    border: 2px solid #007bff; /* إطار بلون اللوجو بتاعك */
+    padding: 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.1); /* ظل بسيط */
+}
+
+.contact-box h2 {
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+    text-decoration: underline; /* عشان يبان تنسيق طالب مهتم */
+}
+
+/* تنسيق الكتابة */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+/* الخانات - واضحة وسهلة */
+.input-group input, 
+.input-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box; /* عشان المقاس يظبط */
+}
+
+.input-group textarea {
+    height: 100px;
+    resize: none; /* عشان ميبوظش شكل الصفحة */
+}
+
+/* الزرار - لونه واضح وحجمه كويس */
+.send-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* تأثير بسيط لما نقف بالماوس (مطلوب في التاسك) */
+.send-btn:hover {
+    background-color: #0056b3; /* اللون بيغمق سنة */
+    color: #fff;
+}
